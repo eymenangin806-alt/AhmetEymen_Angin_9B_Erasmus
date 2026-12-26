@@ -6,6 +6,6 @@ Select an organelle and answer its two multiple-choice questions. Incorrect answ
 
 ## Play
 
-https://eymenangin806-alt.github.io/AhmetEymen_Ang-n_9B_Erasmus/
+https://eymenangin806-alt.github.io/AhmetEymen_Angin_9B_Erasmus/
 
 Built with HTML, CSS, and JavaScript.
