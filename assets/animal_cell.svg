@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="760" viewBox="0 0 900 760">
+  <defs>
+    <radialGradient id="cyto"><stop stop-color="#1d4861"/><stop offset="1" stop-color="#10283f"/></radialGradient>
+    <linearGradient id="membrane"><stop stop-color="#6cf3e6"/><stop offset="1" stop-color="#947ff0"/></linearGradient>
+    <radialGradient id="nucleus"><stop stop-color="#765eb8"/><stop offset="1" stop-color="#32245b"/></radialGradient>
+    <linearGradient id="mito"><stop stop-color="#ffca83"/><stop offset="1" stop-color="#ec718c"/></linearGradient>
+    <radialGradient id="vac"><stop stop-color="#a4fff1"/><stop offset="1" stop-color="#2c9fc0"/></radialGradient>
+  </defs>
+  <path d="M450 78 C645 75 808 199 817 374 C827 558 668 681 461 684 C248 690 82 562 83 380 C84 209 237 81 450 78Z" fill="#75f7e7" opacity=".12"/>
+  <path d="M450 88 C639 85 797 203 807 375 C817 551 663 670 460 674 C252 678 94 555 94 380 C94 216 241 91 450 88Z" fill="url(#cyto)" stroke="url(#membrane)" stroke-width="15"/>
+  <path d="M449 103 C630 100 782 210 791 375 C800 541 653 654 460 659 C262 662 111 547 110 380 C110 223 252 106 449 103Z" fill="none" stroke="#bbfff5" stroke-opacity=".45" stroke-width="3"/>
+  <g fill="#7ddbdc" opacity=".45"><circle cx="179" cy="387" r="3"/><circle cx="367" cy="184" r="3"/><circle cx="548" cy="169" r="2.5"/><circle cx="743" cy="385" r="3"/><circle cx="439" cy="579" r="3"/><circle cx="532" cy="552" r="2.5"/></g>
+  <!-- Nucleus: central, surrounded by clear space. -->
+  <circle cx="450" cy="380" r="94" fill="#a987ff" opacity=".16"/>
+  <circle cx="450" cy="380" r="87" fill="#34265d" stroke="#a995e7" stroke-width="5"/>
+  <circle cx="450" cy="380" r="78" fill="url(#nucleus)" stroke="#d8c2ff" stroke-width="2"/>
+  <path d="M409 338 C426 324 449 320 468 327" fill="none" stroke="#ecdaff" stroke-width="5" stroke-linecap="round" opacity=".72"/>
+  <circle cx="470" cy="397" r="18" fill="#ec83c5" stroke="#ffd3ec" stroke-width="2"/>
+  <text x="450" y="490" text-anchor="middle" fill="#d9c7f5" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="2">NUCLEUS</text>
+  <!-- Mitochondrion: upper left. -->
+  <g transform="rotate(-15 260 285)">
+    <ellipse cx="260" cy="285" rx="76" ry="45" fill="#fb9d85" stroke="#ffe0b7" stroke-width="4"/>
+    <ellipse cx="260" cy="285" rx="68" ry="37" fill="url(#mito)" stroke="#fff0d3" stroke-width="2"/>
+    <path d="M205 279 C217 258 226 307 239 283 C251 260 260 258 273 287 C287 313 297 265 313 283" fill="none" stroke="#a94970" stroke-width="6" stroke-linecap="round"/>
+    <path d="M206 294 C219 274 229 323 242 297 C254 275 265 277 278 304 C290 324 300 281 313 298" fill="none" stroke="#fff2d8" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <!-- Ribosome: upper right. -->
+  <circle cx="650" cy="285" r="57" fill="#f3cc6a" opacity=".13"/>
+  <path d="M604 282 C604 254 624 238 650 238 C676 238 697 254 697 282 C697 292 693 298 688 305 L612 305 C607 298 604 291 604 282Z" fill="#f9d778" stroke="#fff0b5" stroke-width="3"/>
+  <path d="M620 311 C620 295 633 284 650 284 C667 284 680 295 680 311 C680 329 667 340 650 340 C633 340 620 329 620 311Z" fill="#f4a2cc" stroke="#ffe1ed" stroke-width="3"/>
+  <circle cx="635" cy="270" r="4" fill="#fff7cf"/><circle cx="663" cy="259" r="3.5" fill="#fff7cf"/>
+  <!-- Rough endoplasmic reticulum: lower left. -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M186 464 C211 441 252 442 274 461 C293 478 320 469 337 452 M184 486 C212 469 237 479 256 493 C281 511 313 507 338 488 M185 512 C215 499 239 517 259 524 C287 535 312 530 338 512" stroke="#8e6bd1" stroke-width="13"/>
+    <path d="M186 464 C211 441 252 442 274 461 C293 478 320 469 337 452 M184 486 C212 469 237 479 256 493 C281 511 313 507 338 488 M185 512 C215 499 239 517 259 524 C287 535 312 530 338 512" stroke="#ddc3ff" stroke-width="4"/>
+  </g>
+  <g fill="#ffe7a6"><circle cx="207" cy="450" r="4"/><circle cx="239" cy="447" r="4"/><circle cx="283" cy="465" r="4"/><circle cx="313" cy="471" r="4"/><circle cx="207" cy="478" r="4"/><circle cx="260" cy="493" r="4"/><circle cx="302" cy="508" r="4"/></g>
+  <!-- Vacuole: lower right. -->
+  <circle cx="650" cy="485" r="55" fill="#3ef5df" opacity=".14"/>
+  <circle cx="650" cy="485" r="49" fill="#237f9b" stroke="#87fbee" stroke-width="4"/>
+  <circle cx="650" cy="485" r="42" fill="url(#vac)" stroke="#d0fff9" stroke-width="2"/>
+  <path d="M624 472 C635 454 654 451 671 460" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".75"/>
+  <circle cx="635" cy="495" r="4.5" fill="#ffe18c"/><circle cx="664" cy="504" r="4" fill="#fff4cd"/>
+</svg>
