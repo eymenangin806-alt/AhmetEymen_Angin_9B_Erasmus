@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cell Division Quest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div><h1>Cell Division Quest</h1><p>A biology learning game</p></div>
+      <span class="subject">GRADE 9 · ANIMAL CELL</span>
+    </header>
+    <section class="readiness" aria-label="Cell readiness">
+      <div class="bar-line"><strong id="readiness-text">CELL READINESS · 0%</strong><strong id="percent">0%</strong></div>
+      <div class="bar"><div id="fill"></div></div>
+      <div id="segments" class="segments"></div>
+    </section>
+    <section class="layout">
+      <div class="cell-card">
+        <h2>ANIMAL CELL</h2>
+        <div class="cell-wrap">
+          <img src="assets/animal_cell.svg" alt="Animal cell with a central nucleus and four separate organelles">
+          <div id="hotspots"></div>
+          <div id="celebration" aria-hidden="true"></div>
+        </div>
+        <p class="hint">SELECT AN ORGANELLE OR ITS NAME</p>
+      </div>
+      <section id="panel" class="panel" aria-live="polite"></section>
+    </section>
+  </main>
+  <audio id="ambient" src="assets/audio/ambient.wav" loop></audio>
+  <audio id="select" src="assets/audio/select.wav"></audio>
+  <audio id="correct" src="assets/audio/correct.wav"></audio>
+  <audio id="incorrect" src="assets/audio/incorrect.wav"></audio>
+  <audio id="progress-sound" src="assets/audio/progress.wav"></audio>
+  <audio id="timer-sound" src="assets/audio/timer.wav"></audio>
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
