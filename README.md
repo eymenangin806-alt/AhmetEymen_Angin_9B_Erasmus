@@ -11,7 +11,7 @@ Cell Division Quest is an educational game for learning about animal-cell organe
 - Each organelle has two multiple-choice questions.
 - Each correct answer earns 1 point, for 8 points total.
 - Completing both questions for an organelle adds 25% to cell readiness.
-- Incorrect answers show the correct answer and an explanation; progress is kept.
+- Correct answers show points earned or organelle completion. Wrong answers and timeouts show the correct answer with an explanation; progress is kept and players can try again.
 - Complete all four organelles to reach 100% readiness and unlock the cell-division animation.
 - Each question has a 90-second timer.
 
